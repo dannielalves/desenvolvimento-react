@@ -8,12 +8,14 @@ import ShowUserName from './components/ShowUserName'
 
 function App() {
   const [count, setCount] = useState(0)
-
+  const user = {
+    name:"Daniel", age:40, job:"Programador FullStack" 
+  }
   return (
     <>
       {/* <ListRender/>
       <ConditionalRender/> */}
-      <ShowUserName/>      
+    <ShowUserName name="Daniel" age="40" user={user} />      
     </>
   )
 }
