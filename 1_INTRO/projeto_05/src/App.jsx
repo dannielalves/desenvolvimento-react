@@ -2,6 +2,8 @@ import { useState } from 'react'
 import './App.css'
 //Importa o componnete ExibirPessoas
 import ExibirPessoas from './components/EbibirPessoas'
+//Importar componente ExecuteFunction
+import ExecuteFunction from './components/ExecuteFunction'
 
 function App() {
   
@@ -43,13 +45,27 @@ function App() {
   }
 ];
 
+//  pessoas.map((pessoa) => {
+//     function Message(pessoa) {
+ 
+//     console.log("Clicou em " + pessoa.nome)
+//   }
+//   })
+
+  function showMessage()  {
+    
+        console.log("Clicou")
+  
+  }
+
 
   return (
     <>
       {pessoas.map((pessoa, id) => (
-        <ExibirPessoas key={id} pessoas={pessoa}/>
+        <ExibirPessoas key={id} pessoas={pessoa} myFunction={showMessage}/>
       ))}
 
+      {/* <ExecuteFunction myFunction={showMessage}/> */}
     </>
   )
 }

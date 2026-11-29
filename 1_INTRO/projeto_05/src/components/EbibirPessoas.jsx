@@ -1,4 +1,4 @@
-const ExibirPessoas = ({pessoas}) => {
+const ExibirPessoas = ({pessoas, myFunction}) => {
     const {id, nome, idade, foto, ativo} = pessoas
 
 
@@ -17,6 +17,7 @@ const ExibirPessoas = ({pessoas}) => {
                 {ativo || 
                     <p>Status: <span className="status-false">Indisponível</span></p>
                 }
+                <button onClick={myFunction}>Clique</button>
 
             </div>
         </div>   
