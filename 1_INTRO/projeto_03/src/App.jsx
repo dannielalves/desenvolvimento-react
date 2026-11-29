@@ -204,7 +204,7 @@ const carros = [
     ano: 2020,
     cor: "Branco",
     preco: 112000,
-    disponivel: false,
+    disponivel: true,
     imagem: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800",
     especificacoes: {
       motor: "1.4 TSI",
