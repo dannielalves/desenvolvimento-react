@@ -28,8 +28,8 @@ const PeopleDetails = ({pessoas}) => {
                     </li>
                     <li>Habilidades: 
                         <ul>
-                            {habilidades.map((habilidade, id) => (
-                               <li key={id}>{habilidade}</li>
+                            {habilidades.map((habilidade, index) => (
+                               <li key={index}>{habilidade}</li>
                             ))}
                         </ul>
                     </li>
