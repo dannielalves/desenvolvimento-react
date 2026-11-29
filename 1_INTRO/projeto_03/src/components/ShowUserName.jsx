@@ -1,7 +1,7 @@
 
 const ShowUserName = (props) => {
     const {name, age, user, userName} = props
-    const {name: name_u, age: age_u, job: job_u} = user
+    const {name: name_u, age: age_u, job: job_u} = user //desestruturação de props
   return (
     <div>
         <h2>O nome do usuário é: {name} e tem {age} anos.</h2>
