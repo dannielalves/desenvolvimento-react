@@ -4,7 +4,10 @@ import './App.css'
 import ExibirPessoas from './components/EbibirPessoas'
 //Importar componente ExecuteFunction
 import ExecuteFunction from './components/ExecuteFunction'
-
+//Import componente Message
+import Message from './components/Message'
+//Import componente ChangeMessageState
+import ChangeMessageState from './components/ChangeMessageState'
 function App() {
   
   const pessoas = [
@@ -58,14 +61,25 @@ function App() {
   
   }
 
+//State LIFT
+const [message, setMessage] = useState("")
+
+const handleMessage = (msg) => {
+  setMessage(msg)
+}
 
   return (
     <>
+       <Message msg={message}/>
+       <ChangeMessageState handleMessage={handleMessage}/>
       {pessoas.map((pessoa, id) => (
         <ExibirPessoas key={id} pessoas={pessoa} myFunction={showMessage}/>
       ))}
 
       {/* <ExecuteFunction myFunction={showMessage}/> */}
+
+      {/* State Lift */}
+     
     </>
   )
 }

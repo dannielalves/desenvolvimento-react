@@ -1,6 +1,12 @@
+import { useState } from "react"
+
 const ExibirPessoas = ({pessoas, myFunction}) => {
     const {id, nome, idade, foto, ativo} = pessoas
-
+    
+    function exibirClique(useState) {
+        console.log(`Clicou em: ${nome} - Status: ${ativo}`)
+        
+    }
 
     return (
         <>
@@ -17,7 +23,7 @@ const ExibirPessoas = ({pessoas, myFunction}) => {
                 {ativo || 
                     <p>Status: <span className="status-false">Indisponível</span></p>
                 }
-                <button onClick={myFunction}>Clique</button>
+                <button onClick={exibirClique}>Clique aqui!</button>
 
             </div>
         </div>   
