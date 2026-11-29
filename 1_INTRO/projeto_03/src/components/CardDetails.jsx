@@ -5,8 +5,8 @@ const CardDetails = (props) => {
 
     return (
         <>
-        <h2>Mensagem: {title}</h2>
-        <h3>Autor: {author}</h3>
+                <h2>Mensagem: {title}</h2>
+                <h3>Autor: {author}</h3>
         </>
     )
 }

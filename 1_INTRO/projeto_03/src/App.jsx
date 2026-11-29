@@ -10,6 +10,7 @@ import CarDetails from './components/CarDetails'
 import ComputerDetails from './components/ComputerDetails'
 import PeopleDetails from './components/PeopleDetails'
 import MyCars from './components/MyCars'
+import Container from './components/Container'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -294,6 +295,10 @@ const carros = [
         <MyCars key={carro.id} carros={carro}/>
        ))} 
 
+      <Container myValue="15%">
+        <h3>Endereço: Rua Major Facundo, 450</h3>
+        <h3>Centro - Fortaleza - Ceará</h3>
+      </Container>
 
     </>
   )
