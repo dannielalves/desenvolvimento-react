@@ -8,6 +8,8 @@ import ExecuteFunction from './components/ExecuteFunction'
 import Message from './components/Message'
 //Import componente ChangeMessageState
 import ChangeMessageState from './components/ChangeMessageState'
+//
+import UserDetails from './components/UserDetails'
 function App() {
   
   const pessoas = [
@@ -67,19 +69,31 @@ const [message, setMessage] = useState("")
 const handleMessage = (msg) => {
   setMessage(msg)
 }
+/* DESAFIO */
+const users = [
+  {id: 1, name: "Daniel", job: "Programaador", age: 41 },
+  {id: 2, name: "Marta", job: "Professora", age: 31 },
+  {id: 3, name: "Tânia", job: "Diretora", age: 43 },
+  {id: 4, name: "Carlos", job: "Estudante", age: 15 },
+]
 
   return (
     <>
-       <Message msg={message}/>
+    
+       {/* <Message msg={message}/>
        <ChangeMessageState handleMessage={handleMessage}/>
       {pessoas.map((pessoa, id) => (
         <ExibirPessoas key={id} pessoas={pessoa} myFunction={showMessage}/>
-      ))}
+      ))} */}
 
       {/* <ExecuteFunction myFunction={showMessage}/> */}
 
       {/* State Lift */}
-     
+     {/* DESAFIO */ }
+     {users.map((user) => (
+        <UserDetails key={user.id} name={user.name} job={user.job} age={user.age}/>
+     ))}
+
     </>
   )
 }
